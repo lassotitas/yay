@@ -1,4 +1,4 @@
-# A Birthday Surprise — Interactive Scrapbook Keepsake
+# A Birthday Surprise 
 
 A warm, romantic, single-file birthday surprise built with plain HTML, CSS, and vanilla JavaScript. No build step, no frameworks, and no local dependencies.
 
